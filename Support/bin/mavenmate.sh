@@ -19,6 +19,6 @@ else
 fi
 
 
-ruby18  -- "$TM_BUNDLE_SUPPORT/lib/MavenMate.rb" -m "$TM_MVN" -l "$MVN_PROJECT" $@
+"${TM_RUBY:-/usr/bin/ruby}"  -- "$TM_BUNDLE_SUPPORT/lib/MavenMate.rb" -m "$TM_MVN" -l "$MVN_PROJECT" $@
 
 rescan_project
